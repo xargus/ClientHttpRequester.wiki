@@ -1,4 +1,16 @@
 ## maven upload 명령어
+~/.m2/settings.xml
+```xml
+<settings>
+  <servers>
+    <server>
+      <id>github</id>
+      <username></username>
+      <password></password>
+    </server>
+  </servers>
+</settings>
+```
 ```java
 mvn clean deploy
 ```
