@@ -19,7 +19,7 @@ mvn clean deploy
 ```java
 	<repositories>
 		<repository>
-			<id>ClientHttpRequester-mvn-repo</id>
+			<id>ClientHttpRequester</id>
 			<url>https://github.com/xargus/ClientHttpRequester/mvn-repo/</url>
 			<snapshots>
 				<enabled>true</enabled>
