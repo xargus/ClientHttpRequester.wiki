@@ -17,16 +17,16 @@ mvn clean deploy
 
 ## maven download source
 ```java
-	<repositories>
-		<repository>
-			<id>ClientHttpRequester</id>
-			<url>https://github.com/xargus/ClientHttpRequester/mvn-repo/</url>
-			<snapshots>
-				<enabled>true</enabled>
-				<updatePolicy>always</updatePolicy>
-			</snapshots>
-		</repository>
-	</repositories>
+<repositories>	
+	<repository>
+		<id>ClientHttpRequester-mvn-repo</id>
+		<url>https://raw.github.com/xargus/ClientHttpRequester/mvn-repo/</url>
+		<snapshots>
+			<enabled>true</enabled>
+			<updatePolicy>always</updatePolicy>
+		</snapshots>
+	</repository>
+</repositories>
 ```
 
 ```java
